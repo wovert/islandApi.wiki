@@ -1,1 +1,1 @@
-Welcome to the islandApi wiki!
+[访问接口文档地址](http://bl.7yue.pro/dev/classic.html)
